@@ -1,3 +1,20 @@
+# ios-sweet-qemu
+
+Our QEMU fork for the [ios-sweet](https://github.com/albrans1bas-beep/ios-sweet)
+iOS emulator (S3 in that repo's plan). Imported from upstream with full history
+(no squash — the history is the GPLv2 attribution and source offer).
+
+- Upstream: [YahiaAngelo/qemu-vphone](https://github.com/YahiaAngelo/qemu-vphone), branch `vphone`
+- Pinned commit: `74a7cda52b41843da77fc1091c439c03dd56104d` (2026-11-11)
+- Imported: 2026-12-02, as a GitHub fork of the upstream repo
+
+Our patches live under `patches/sweet/` as applied commits on `vphone` (first:
+the RAM-framebuffer display console, `docs/DISPLAY-PATH.md` §3A in ios-sweet).
+The fork contains no Apple bits and no ios-sweet code. QEMU is GPLv2; see
+`LICENSE`.
+
+---
+
 # qemu-vphone
 
 QEMU with the machine model and changes that
