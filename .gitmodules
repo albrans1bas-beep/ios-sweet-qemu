@@ -37,3 +37,7 @@
 [submodule "util/mlib"]
 	path = util/mlib
 	url = https://github.com/P-p-H-d/mlib
+
+[submodule "dynarmic"]
+	path = subprojects/dynarmic
+	url = https://github.com/azahar-emu/dynarmic.git
